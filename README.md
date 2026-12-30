@@ -1,8 +1,20 @@
-# Drama-Online-Shopping-Website
-Drama Online Shopping Website
+# A Small Drama
 
-- Project Scope: The scope of this project will be on Customers and Sellers. Customer can buy products and put products in cart and The seller has a dashboard and can add different categories and products.
+An umbrella shop page where the wind turns an umbrella inside out as you scroll It works on phones and computers.
 
-- Tools: HTML, CSS, jQuery , PHP, MySQL.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![Drama Image](https://github.com/AhmedIssa11/Drama-Online-Shopping-Website/blob/master/drama-img.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on Drama Online Shopping Website by AhmedIssa11 The page, styles and scripts were rewritten; the images come from the original.
